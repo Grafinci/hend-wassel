@@ -1,4 +1,5 @@
-(()=>{const $=(q,e=document)=>[...e.querySelectorAll(q)],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+(()=>{const lb=document.getElementById('lb');if(lb){document.querySelectorAll('.jr a').forEach(a=>a.onclick=e=>{e.preventDefault();const i=lb.querySelector('img');i.src=a.href;i.alt=a.firstChild.alt;lb.showModal()});lb.onclick=e=>{if(e.target==lb||e.target.matches('button'))lb.close()}}
+const $=(q,e=document)=>[...e.querySelectorAll(q)],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* selections and scenes start when seen */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const t=e.target;
  if(t.matches('.sel'))return t.classList.add('go');t.classList.add('on');
